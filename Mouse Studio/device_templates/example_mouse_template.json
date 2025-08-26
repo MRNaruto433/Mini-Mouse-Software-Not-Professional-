@@ -1,0 +1,19 @@
+{
+  "name": "Example Mouse X1000",
+  "vendor_id": "0x1532",
+  "product_id": "0x0067",
+  "packets": {
+    "on_connect": [
+      "00 FF 01 02",
+      "01 02 03 04"
+    ],
+    "set_dpi": [
+      "10 {dpi_low} {dpi_high}",
+      "11 {dpi_low} {dpi_high}",
+      "12 {dpi_low} {dpi_high}",
+      "13 {dpi_low} {dpi_high}"
+    ],
+    "set_rgb": "20 {r} {g} {b} {effect_id}"
+  },
+  "notes": "Replace packets with device-specific bytes."
+}
